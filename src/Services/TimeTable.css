@@ -1,0 +1,25 @@
+.tt-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 26px; align-items: start; }
+.tt-panel { border: 1px solid var(--border); border-radius: 8px; padding: 22px; background: #fff; }
+.tt-panel h2 { font-size: 20px; font-weight: 500; margin-bottom: 16px; }
+.tt-controls { display: grid; grid-template-columns: 1fr 1fr auto; gap: 10px; align-items: end; margin-bottom: 20px; }
+.tt-controls label { display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; font-weight: 600; }
+.tt-controls input, .tt-controls select, .tt-add-form input, .tt-add-form select { border: 1px solid var(--border); border-radius: 4px; padding: 9px 11px; font-size: 13.5px; }
+.tt-slots { display: flex; flex-direction: column; gap: 12px; }
+.tt-slot { display: grid; grid-template-columns: 122px 1fr; gap: 14px; padding: 14px; border: 1px solid var(--border); border-left: 4px solid var(--blue); border-radius: 6px; background: #fafcff; }
+.tt-time { font-size: 13px; font-weight: 700; color: var(--blue); }
+.tt-slot h4 { font-size: 15px; margin-bottom: 3px; }
+.tt-slot p { font-size: 13px; color: var(--ink-2); }
+
+.tt-add-form { display: flex; gap: 8px; margin-bottom: 16px; }
+.tt-add-form input { flex: 1; }
+.tt-todo-list { display: flex; flex-direction: column; gap: 10px; }
+.tt-todo { border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.tt-todo.done span { text-decoration: line-through; color: var(--muted); }
+.tt-todo label { display: flex; align-items: center; gap: 10px; font-size: 14px; cursor: pointer; }
+.tt-todo-meta { display: flex; align-items: center; gap: 8px; }
+.tt-todo-meta small { padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 600; }
+.prio-high { background: #fff1f1; color: #da1e28; }
+.prio-medium { background: var(--blue-soft); color: var(--blue); }
+.prio-low { background: var(--subtle); color: var(--ink-2); }
+.tag-pill { background: #f4f4f4; color: var(--ink-2); }
+@media (max-width: 960px) { .tt-grid, .tt-controls { grid-template-columns: 1fr; } .tt-slot { grid-template-columns: 1fr; } }
